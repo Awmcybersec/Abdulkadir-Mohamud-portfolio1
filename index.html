@@ -1,0 +1,2559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#061018" />
+  <meta name="description" content="Abdulkadir Hassan Mohamud — IT Professional, Cybersecurity Analyst, Ethical Hacker and AI Software Developer." />
+  <title>Abdulkadir Hassan Mohamud | IT & Cybersecurity</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #050d14;
+      --panel: #091923;
+      --panel2: #0b202b;
+      --line: rgba(70,239,190,.18);
+      --green: #35e6b0;
+      --green2: #13b98b;
+      --text: #eef8f7;
+      --muted: #9db4b8;
+      --white: #fff;
+      --shadow: 0 20px 70px rgba(0,0,0,.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    body:before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 80% 10%,rgba(15,180,139,.12),transparent 28%),
+        radial-gradient(circle at 5% 55%,rgba(0,115,130,.10),transparent 30%),
+        linear-gradient(135deg,#050d14,#06131c 55%,#041018);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px,calc(100% - 44px));
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(4,13,20,.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 230px;
+    }
+
+    .brand-mark {
+      font: 700 27px "Space Grotesk";
+      letter-spacing: -2px;
+      color: var(--green);
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1.25;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      color: #c8d8d9;
+      transition: .25s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--green);
+    }
+
+    .nav-links a.active:after {
+      content: "";
+      display: block;
+      height: 2px;
+      background: var(--green);
+      margin-top: 8px;
+      border-radius: 5px;
+    }
+
+    .nav-cta,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border: 1px solid var(--green);
+      border-radius: 9px;
+      padding: 11px 17px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      transition: .25s;
+    }
+
+    .nav-cta:hover,
+    .btn:hover {
+      background: var(--green);
+      color: #032018;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(53,230,176,.2);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--line);
+      color: var(--green);
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 20px;
+    }
+
+    /* HERO */
+
+    .hero {
+      position: relative;
+      padding: 76px 0 48px;
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg,rgba(4,14,21,.98) 0%,rgba(4,14,21,.88) 42%,rgba(4,14,21,.22) 100%),
+        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1800&q=85') center/cover;
+      opacity: .52;
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg,var(--bg),transparent 20%,transparent 80%,var(--bg));
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow:before {
+      content: "";
+      width: 25px;
+      height: 1px;
+      background: var(--green);
+    }
+
+    h1,h2,h3 {
+      font-family: "Space Grotesk",sans-serif;
+      line-height: 1.12;
+    }
+
+    h1 {
+      font-size: clamp(42px,5.2vw,68px);
+      letter-spacing: -2.5px;
+      margin: 19px 0 16px;
+      max-width: 650px;
+    }
+
+    h1 span {
+      color: var(--green);
+    }
+
+    .role-line {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .role-line b {
+      color: var(--green);
+      padding: 0 7px;
+    }
+
+    .hero-copy {
+      max-width: 530px;
+      color: #c0d0d2;
+      font-size: 14px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 27px;
+    }
+
+    .btn.primary {
+      background: var(--green);
+      color: #032018;
+    }
+
+    .socials {
+      display: flex;
+      gap: 17px;
+      margin-top: 25px;
+      color: #d5e5e5;
+      font-size: 13px;
+    }
+
+    .socials a:hover {
+      color: var(--green);
+    }
+
+    .portrait-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: end;
+      min-height: 420px;
+    }
+
+    .portrait-glow {
+      position: absolute;
+      width: 75%;
+      height: 75%;
+      bottom: 4%;
+      border-radius: 50%;
+      background: rgba(19,220,162,.22);
+      filter: blur(70px);
+    }
+
+    .portrait {
+      position: relative;
+      z-index: 1;
+      width: min(100%,440px);
+      height: 450px;
+      object-fit: cover;
+      object-position: center 24%;
+      border-radius: 24px 24px 8px 8px;
+      border: 1px solid rgba(53,230,176,.48);
+      box-shadow: 0 25px 80px rgba(0,0,0,.55);
+      mask-image: linear-gradient(to bottom,black 82%,transparent 100%);
+    }
+
+    .working-card {
+      position: absolute;
+      z-index: 2;
+      right: -6px;
+      top: 55px;
+      width: 210px;
+      padding: 18px;
+      background: rgba(4,17,25,.88);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      backdrop-filter: blur(15px);
+      box-shadow: var(--shadow);
+    }
+
+    .working-card h3 {
+      font-size: 13px;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    .working-card li {
+      list-style: none;
+      font-size: 10px;
+      color: #c7d7d9;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+
+    .working-card li:before {
+      content: "✦";
+      color: var(--green);
+      margin-right: 8px;
+    }
+
+    /* STATS */
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 13px;
+      padding: 0 0 54px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .stat {
+      padding: 17px 20px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: linear-gradient(145deg,rgba(10,31,42,.88),rgba(5,17,25,.8));
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .stat-icon,
+    .round-icon {
+      width: 43px;
+      height: 43px;
+      flex: none;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--green);
+      font-size: 19px;
+      background: rgba(53,230,176,.06);
+    }
+
+    .stat strong {
+      font: 700 27px "Space Grotesk";
+      color: var(--green);
+      display: block;
+      line-height: 1.1;
+    }
+
+    .stat span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* GENERAL SECTIONS */
+
+    section {
+      padding: 74px 0;
+      border-top: 1px solid rgba(70,239,190,.10);
+    }
+
+    .section-head {
+      margin-bottom: 30px;
+    }
+
+    .section-no {
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 9px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(27px,3vw,38px);
+      letter-spacing: -1px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 10px;
+      max-width: 620px;
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 35px;
+      align-items: center;
+    }
+
+    .about-copy p {
+      color: #b8cacc;
+      font-size: 14px;
+      margin: 0 0 15px;
+    }
+
+    .about-photo {
+      position: relative;
+      max-width: 430px;
+      margin: auto;
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      object-position: center 22%;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+    }
+
+    .about-photo:after {
+      content: "";
+      position: absolute;
+      inset: 12px -12px -12px 12px;
+      border: 1px solid rgba(53,230,176,.35);
+      border-radius: 16px;
+      z-index: -1;
+    }
+
+    .focus-list {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .focus-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #d4e2e2;
+      font-size: 12px;
+    }
+
+    .focus-item i {
+      font-style: normal;
+      color: var(--green);
+      font-size: 17px;
+    }
+
+    /* PROFESSIONAL EXPERIENCE */
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 18px;
+    }
+
+    .experience-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: linear-gradient(145deg,rgba(11,34,45,.9),rgba(5,17,25,.95));
+      transition: .25s;
+    }
+
+    .experience-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(53,230,176,.55);
+      box-shadow: 0 12px 35px rgba(0,0,0,.22);
+    }
+
+    .experience-card h3 {
+      color: var(--green);
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .experience-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+
+    .experience-card ul {
+      padding-left: 19px;
+    }
+
+    .experience-card li {
+      color: #d4e2e2;
+      font-size: 12px;
+      margin: 9px 0;
+    }
+
+    .experience-card li::marker {
+      color: var(--green);
+    }
+
+    .experience-highlight {
+      color: var(--green);
+      font: 700 30px "Space Grotesk";
+      margin-bottom: 8px;
+    }
+
+    .experience-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .experience-meta span {
+      font-size: 10px;
+      color: var(--green);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 5px 9px;
+      background: rgba(53,230,176,.05);
+    }
+
+    .experience-card .company-name {
+      color: #eef8f7;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .experience-card .job-date {
+      color: var(--green);
+      font-size: 11px;
+      margin-bottom: 12px;
+    }
+
+    .experience-card .experience-media {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin: 0 0 16px;
+    }
+
+    .experience-card .experience-media img {
+      display: block;
+      width: 100%;
+      max-height: 190px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+
+    .experience-card .experience-media .founder-photo {
+      width: 112px;
+      height: 118px;
+      flex: 0 0 112px;
+      object-position: center top;
+    }
+
+    .experience-card .experience-media .awm-logo {
+      width: 112px;
+      height: 118px;
+      flex: 0 0 112px;
+      object-fit: contain;
+      background: #fff;
+    }
+
+    .experience-card .training-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin: 14px 0;
+    }
+
+    .experience-card .training-gallery img {
+      width: 100%;
+      height: 125px;
+      object-fit: cover;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+    }
+
+    /* SKILLS */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(6,1fr);
+      gap: 12px;
+    }
+
+    .skill {
+      min-height: 105px;
+      padding: 17px 10px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: linear-gradient(145deg,rgba(11,34,45,.85),rgba(5,17,25,.9));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-align: center;
+      transition: .25s;
+    }
+
+    .skill:hover,
+    .project:hover,
+    .cert:hover,
+    .edu-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(53,230,176,.55);
+      box-shadow: 0 12px 35px rgba(0,0,0,.22);
+    }
+
+    .skill .symbol {
+      font-size: 25px;
+      color: var(--green);
+    }
+
+    .skill span:last-child {
+      font-size: 11px;
+      color: #d4e1e2;
+    }
+
+    /* EDUCATION */
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .edu-card {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--panel);
+      display: flex;
+      gap: 15px;
+      transition: .25s;
+    }
+
+    .edu-card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .edu-card p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .edu-card .status {
+      display: inline-block;
+      margin-top: 11px;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* CERTIFICATIONS */
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 12px;
+    }
+
+    .cert {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: rgba(8,26,36,.85);
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: .25s;
+    }
+
+    .cert-num {
+      font: 700 13px "Space Grotesk";
+      color: var(--green);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 7px 9px;
+    }
+
+    .cert h3 {
+      font: 600 12px "DM Sans";
+      line-height: 1.4;
+    }
+
+    .cert p {
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .project {
+      width: 100%;
+      min-width: 0;
+      min-height: 100%;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--panel);
+      transition: .25s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-visual {
+      width: 100%;
+      height: 220px;
+      flex: none;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 50%,rgba(53,230,176,.18),transparent 55%),
+        linear-gradient(135deg,#0a2933,#07131e);
+      font: 700 27px "Space Grotesk";
+      color: var(--green);
+      letter-spacing: 2px;
+    }
+
+    .nexus-visual {
+      height: 380px;
+    }
+
+    .nexus-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .lab-visual {
+      height: 220px;
+    }
+
+    .lab-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .sihub-project-gallery {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 8px;
+      padding: 10px;
+      height: 260px;
+      background: linear-gradient(135deg,#0a2933,#07131e);
+    }
+
+    .sihub-project-gallery a {
+      min-width: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      display: block;
+    }
+
+    .sihub-project-gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform .45s;
+    }
+
+    .sihub-project-gallery a:hover img {
+      transform: scale(1.04);
+    }
+
+    .project-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform .45s;
+    }
+
+    .project:hover .project-visual img {
+      transform: scale(1.045);
+    }
+
+    .project-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .project h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      font-size: 13px;
+      color: var(--muted);
+      min-height: 78px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .tags span {
+      font-size: 10px;
+      color: var(--green);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 5px 9px;
+    }
+
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: auto;
+      padding-top: 22px;
+    }
+
+    .project-link {
+      display: inline-flex;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+      color: #8affd9;
+    }
+
+    .soc-visual {
+      height: 220px;
+      background: linear-gradient(135deg,#071521,#0b2935);
+    }
+
+    .soc-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* CV & RESOURCES */
+
+    .asset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .asset-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: linear-gradient(145deg,rgba(11,34,45,.9),rgba(5,17,25,.95));
+    }
+
+    .asset-card h3 {
+      color: var(--green);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .asset-card p {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 17px;
+    }
+
+    .upload-zone {
+      display: block;
+      border: 1px dashed rgba(53,230,176,.5);
+      border-radius: 12px;
+      padding: 25px 15px;
+      text-align: center;
+      background: rgba(53,230,176,.035);
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .upload-zone:hover {
+      border-color: var(--green);
+      background: rgba(53,230,176,.08);
+    }
+
+    .upload-zone strong {
+      display: block;
+      color: var(--green);
+      font-size: 14px;
+      margin-bottom: 7px;
+    }
+
+    .upload-zone span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .upload-zone input {
+      display: block;
+      width: 100%;
+      margin-top: 15px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .asset-preview {
+      display: none;
+      margin-top: 18px;
+    }
+
+    .asset-preview.active {
+      display: block;
+    }
+
+    .asset-preview iframe {
+      width: 100%;
+      height: 430px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: white;
+    }
+
+    .asset-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 13px;
+    }
+
+    .asset-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border: 1px solid var(--green);
+      border-radius: 8px;
+      background: transparent;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .asset-button:hover {
+      background: var(--green);
+      color: #032018;
+    }
+
+    .asset-button.danger {
+      border-color: #ff7272;
+      color: #ff9292;
+    }
+
+    .asset-button.danger:hover {
+      background: #ff7272;
+      color: #180303;
+    }
+
+    .asset-status {
+      color: var(--green);
+      font-size: 11px;
+      margin-top: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    /* PROJECT EVIDENCE GALLERY */
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 13px;
+      margin-top: 20px;
+    }
+
+    .evidence-item {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      overflow: hidden;
+      background: var(--panel2);
+      cursor: zoom-in;
+      transition: .25s;
+    }
+
+    .evidence-item:hover {
+      border-color: var(--green);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(0,0,0,.3);
+    }
+
+    .evidence-item img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform .35s;
+    }
+
+    .evidence-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .evidence-caption {
+      padding: 11px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* FULLSCREEN IMAGE VIEWER */
+
+    .image-viewer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,.96);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 55px 20px 25px;
+    }
+
+    .image-viewer.active {
+      display: flex;
+    }
+
+    .image-viewer img {
+      max-width: 95%;
+      max-height: 82vh;
+      object-fit: contain;
+      border-radius: 8px;
+      box-shadow: 0 15px 60px rgba(0,0,0,.6);
+    }
+
+    .image-viewer p {
+      color: var(--green);
+      margin-top: 15px;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .image-viewer .close-viewer {
+      position: absolute;
+      top: 18px;
+      right: 25px;
+      width: 45px;
+      height: 45px;
+      border: 1px solid var(--green);
+      border-radius: 50%;
+      background: rgba(5,20,25,.9);
+      color: var(--green);
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* CONTACT */
+
+    .contact-panel {
+      padding: 32px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background:
+        radial-gradient(circle at 90% 10%,rgba(53,230,176,.12),transparent 30%),
+        var(--panel);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 13px;
+      margin-top: 23px;
+    }
+
+    .contact-item {
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: rgba(3,14,21,.55);
+    }
+
+    .contact-item small {
+      color: var(--green);
+      display: block;
+      font-size: 10px;
+      margin-bottom: 5px;
+    }
+
+    .contact-item a {
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 23px 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .footer-brand {
+      font: 700 22px "Space Grotesk";
+      color: var(--green);
+    }
+
+    .to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--green);
+      border-radius: 10px;
+      background: #09221f;
+      color: var(--green);
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: .25s;
+      z-index: 90;
+    }
+
+    .to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* ANIMATIONS */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .7s,transform .7s;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* TABLET */
+
+    @media(max-width:980px) {
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .working-card {
+        right: -12px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(4,1fr);
+      }
+
+      .project-visual {
+        height: 190px;
+      }
+
+      .sihub-project-gallery {
+        height: 190px;
+        padding: 7px;
+        gap: 6px;
+      }
+    }
+
+    /* MOBILE */
+
+    @media(max-width:760px) {
+      .container {
+        width: min(100% - 30px,560px);
+      }
+
+      .nav {
+        height: 68px;
+      }
+
+      .brand {
+        min-width: 0;
+      }
+
+      .brand-sub {
+        display: none;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        padding: 18px 22px 22px;
+        background: rgba(4,13,20,.98);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        font-size: 13px;
+      }
+
+      .nav-links a.active:after {
+        display: none;
+      }
+
+      .hero {
+        padding: 50px 0 28px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .hero-copy {
+        font-size: 13px;
+      }
+
+      .role-line {
+        font-size: 14px;
+      }
+
+      .portrait-wrap {
+        min-height: 320px;
+        margin-top: 5px;
+      }
+
+      .portrait {
+        height: 330px;
+        width: min(82%,350px);
+      }
+
+      .working-card {
+        right: 0;
+        top: 25px;
+        width: 155px;
+        padding: 12px;
+      }
+
+      .working-card h3 {
+        font-size: 11px;
+      }
+
+      .working-card li {
+        font-size: 9px;
+      }
+
+      .stats {
+        grid-template-columns: repeat(2,1fr);
+        gap: 9px;
+        padding-bottom: 35px;
+      }
+
+      .stat {
+        padding: 13px 11px;
+        gap: 9px;
+      }
+
+      .stat-icon {
+        width: 35px;
+        height: 35px;
+      }
+
+      .stat strong {
+        font-size: 22px;
+      }
+
+      .stat span {
+        font-size: 10px;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo {
+        margin: 8px auto 0;
+        width: 88%;
+      }
+
+      .focus-list {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(3,1fr);
+        gap: 9px;
+      }
+
+      .skill {
+        min-height: 92px;
+        padding: 12px 5px;
+      }
+
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .project-visual {
+        height: 200px;
+      }
+
+      .project-body {
+        padding: 19px;
+      }
+
+      .project p {
+        min-height: 0;
+      }
+
+      .asset-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .evidence-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+
+      .evidence-item img {
+        height: 155px;
+      }
+
+      .asset-card {
+        padding: 18px;
+      }
+
+      .asset-preview iframe {
+        height: 350px;
+      }
+
+      .image-viewer img {
+        max-width: 100%;
+        max-height: 75vh;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-panel {
+        padding: 22px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media(max-width:390px) {
+      h1 {
+        font-size: 39px;
+      }
+
+      .working-card {
+        width: 140px;
+      }
+
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .focus-list {
+        grid-template-columns: 1fr;
+      }
+
+      .evidence-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *:before,
+      *:after {
+        transition: none !important;
+        animation: none !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Home">
+      <span class="brand-mark">AHM</span>
+      <span>
+        <span class="brand-name">Abdulkadir Hassan Mohamud</span>
+        <span class="brand-sub">IT Professional | Cybersecurity | AI Developer</span>
+      </span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#career-assets">CV & Resources</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-cta" href="#contact">✉ Contact Me</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+
+      <div class="hero-text reveal">
+        <div class="eyebrow">IT Professional · Cybersecurity · AI Developer</div>
+
+        <h1>Abdulkadir Hassan <span>Mohamud</span></h1>
+
+        <div class="role-line">
+          IT Support Specialist <b>|</b> Cybersecurity Analyst<br>
+          Ethical Hacker <b>|</b> AI Software Developer
+        </div>
+
+        <p class="hero-copy">
+          Passionate about technology, security, and innovation. I help organizations maintain reliable IT environments, strengthen digital security, and build practical technology solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore My Projects ↗</a>
+          <a class="btn" href="#contact">✉ Get In Touch</a>
+        </div>
+
+        <div class="socials">
+          <a href="https://linkedin.com/in/eng-abdulkadir-mohamud-15a504331" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://awn-nexus-pentest-soc-5expd.faable.link/" target="_blank" rel="noopener">AWM-NEXUS ↗</a>
+          <a href="mailto:abdulkadirwaajib@gmail.com">Email ↗</a>
+        </div>
+      </div>
+
+      <div class="portrait-wrap reveal">
+        <div class="portrait-glow"></div>
+        <img class="portrait" src="profile.jpg" alt="Portrait of Abdulkadir Hassan Mohamud">
+
+        <aside class="working-card">
+          <h3>Professional Focus</h3>
+          <ul>
+            <li>Security Operations & SOC</li>
+            <li>Network Security</li>
+            <li>Ethical Hacking</li>
+            <li>IT Systems & Support</li>
+            <li>AI Software Projects</li>
+          </ul>
+        </aside>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="container stats reveal">
+    <div class="stat">
+      <div class="stat-icon">⌘</div>
+      <div><strong>9+</strong><span>Years in IT</span></div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon">⬡</div>
+      <div><strong>4+</strong><span>Years in IT Security</span></div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon">✧</div>
+      <div><strong>9</strong><span>Courses & Certifications</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container about-grid">
+
+      <div class="about-copy reveal">
+        <div class="section-head">
+          <div class="section-no">01 / About Me</div>
+          <h2>Professional Profile</h2>
+        </div>
+
+        <p>
+          I am an Information Technology professional with 9 years of IT experience and more than 4 years of experience in IT security, including SOC-related work and penetration testing.
+        </p>
+
+        <p>
+          My interests include cybersecurity, ethical hacking, Linux environments, networking, technical support, systems administration, and AI-assisted software development. I enjoy learning, solving technical problems, and building useful solutions.
+        </p>
+
+        <div class="focus-list">
+          <div class="focus-item"><i>◈</i> Cybersecurity & SOC</div>
+          <div class="focus-item"><i>▣</i> IT Support & Systems</div>
+          <div class="focus-item"><i>⌁</i> Ethical Hacking</div>
+          <div class="focus-item"><i>⌘</i> Networking</div>
+          <div class="focus-item"><i>✧</i> AI & Software</div>
+          <div class="focus-item"><i>⌂</i> Linux Administration</div>
+        </div>
+      </div>
+
+      <div class="about-photo reveal">
+        <img src="home-lab1.jpeg" alt="Abdulkadir Hassan Mohamud">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-no">02 / Professional Experience</div>
+        <h2>Professional Experience & Expertise</h2>
+        <p>
+          Practical IT and cybersecurity experience, technical capabilities,
+          and hands-on expertise across multiple technology environments.
+        </p>
+      </div>
+
+      <div class="experience-grid reveal">
+
+        <article class="experience-card">
+          <div class="experience-highlight">9+ Years</div>
+          <h3>IT Professional Experience</h3>
+          <p>
+            Professional experience across IT support, infrastructure,
+            networking, and systems administration.
+          </p>
+          <ul>
+            <li>IT support and technical troubleshooting</li>
+            <li>Computer systems and infrastructure administration</li>
+            <li>Network configuration and diagnostics</li>
+            <li>Windows and Linux environments</li>
+            <li>Hardware and software problem resolution</li>
+            <li>Technical support and system maintenance</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-highlight">4+ Years</div>
+          <h3>Cybersecurity Experience</h3>
+          <p>
+            Practical cybersecurity experience involving security operations,
+            security assessment, and authorized testing environments.
+          </p>
+          <ul>
+            <li>Security Operations Center (SOC) activities</li>
+            <li>Security monitoring and incident investigation</li>
+            <li>Vulnerability assessment</li>
+            <li>Authorized penetration testing</li>
+            <li>Web application and network security testing</li>
+            <li>Network traffic analysis using Wireshark</li>
+            <li>Kali Linux, Nmap, and Burp Suite</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-highlight">Technical</div>
+          <h3>Systems & Infrastructure</h3>
+          <p>
+            Technical capabilities in maintaining, troubleshooting,
+            and supporting IT environments.
+          </p>
+          <ul>
+            <li>Linux and Windows administration</li>
+            <li>Networking and connectivity troubleshooting</li>
+            <li>IT infrastructure support</li>
+            <li>System configuration and maintenance</li>
+          </ul>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-highlight">AI & Development</div>
+          <h3>Software & AI-Powered Development</h3>
+          <p>
+            Practical work involving software development and
+            AI-assisted technology solutions.
+          </p>
+          <ul>
+            <li>AI-assisted software development</li>
+            <li>AI-powered application development</li>
+            <li>Technical problem-solving and debugging</li>
+            <li>Python, JavaScript, and TypeScript</li>
+            <li>Git and GitHub project management</li>
+          </ul>
+        </article>
+
+        <!-- PUNT TECH SOMALIA -->
+        <article class="experience-card">
+          <div class="experience-highlight">2017–2022</div>
+          <h3>Administrative & Technical Support Assistant</h3>
+          <div class="company-name">Punt Tech Somalia</div>
+          <div class="job-date">January 2017 – August 2022</div>
+
+          <div class="experience-meta">
+            <span>IT Support</span>
+            <span>Systems Administration</span>
+            <span>Technical Operations</span>
+          </div>
+
+          <p>
+            Supported daily IT operations, computer systems, technical
+            troubleshooting, and infrastructure maintenance.
+          </p>
+
+          <ul>
+            <li>Provided technical support for Windows systems, desktop hardware and software.</li>
+            <li>Assisted with systems administration and routine IT maintenance.</li>
+            <li>Diagnosed and resolved common hardware, software and network issues.</li>
+            <li>Supported daily technology operations and service delivery.</li>
+            <li>Maintained IT documentation and assisted with technical procedures.</li>
+          </ul>
+        </article>
+
+        <!-- PRODUCTIVE PLAYHOUSE -->
+        <article class="experience-card">
+          <div class="experience-highlight">AI Training</div>
+          <h3>AI Chatbot Training & Evaluation</h3>
+          <div class="company-name">Productive Playhouse</div>
+          <div class="job-date">May 2026 – Present · Remote</div>
+
+          <div class="experience-meta">
+            <span>AI Evaluation</span>
+            <span>Somali & English</span>
+            <span>Google Gemini</span>
+          </div>
+
+          <p>
+            Contribute to AI chatbot training and response evaluation,
+            focusing on language quality, accuracy and contextual understanding.
+          </p>
+
+          <ul>
+            <li>Evaluated AI-generated responses in Somali and English.</li>
+            <li>Reviewed accuracy, relevance, clarity and contextual quality.</li>
+            <li>Identified incomplete, inaccurate and misleading responses.</li>
+            <li>Provided feedback to improve chatbot response quality.</li>
+            <li>Worked with AI-assisted evaluation and training tasks.</li>
+          </ul>
+        </article>
+
+        <!-- SOMALI INNOVATION HUB -->
+        <article class="experience-card">
+          <div class="experience-highlight">IT & Security</div>
+          <h3>Head Officer – IT & Cybersecurity</h3>
+          <div class="company-name">Somali Innovation Hub (SiHub)</div>
+          <div class="job-date">April 2026 – Present</div>
+
+          <div class="experience-meta">
+            <span>IT Operations</span>
+            <span>Cybersecurity</span>
+            <span>Technical Leadership</span>
+          </div>
+
+          <p>
+            Supporting organizational technology operations and cybersecurity
+            activities while contributing to technical problem-solving.
+          </p>
+
+          <ul>
+            <li>Support IT and cybersecurity-related activities.</li>
+            <li>Contribute to technology operations and technical problem-solving.</li>
+            <li>Apply IT and security knowledge to organizational technology needs.</li>
+            <li>Support reliable and secure technology practices.</li>
+          </ul>
+        </article>
+
+        <!-- AWM FOUNDER & CEO -->
+        <article class="experience-card">
+          <div class="experience-media">
+            <img class="founder-photo" src="./awm-founder.webp" alt="Abdulkadir Mohamud, Founder and CEO of AWM">
+            <img class="awm-logo" src="./awm-logo.webp" alt="AWM Advanced Warfare Mitigation Cybersecurity logo">
+          </div>
+          <div class="experience-highlight">Jun 2022 – Present</div>
+          <h3>Founder & CEO | Cybersecurity & AI Systems Engineer</h3>
+          <div class="company-name">AWM — Advanced Warfare Mitigation</div>
+          <div class="job-date">Part-time · Mogadishu, Banaadir, Somalia · On-site</div>
+          <div class="experience-meta">
+            <span>AI Security</span>
+            <span>Cybersecurity Engineering</span>
+            <span>Platform Architecture</span>
+            <span>Offensive & Defensive Security</span>
+          </div>
+          <p>
+            Founder and CEO of AWM, leading the architecture and engineering of an
+            intelligent cybersecurity ecosystem uniting AI, offensive security,
+            and defensive operations. Building an AI-powered platform to protect
+            digital infrastructure, software systems, AI applications, and agents
+            against evolving threats.
+          </p>
+          <ul>
+            <li><strong>AI Security & LLM Protection:</strong> Defending against Prompt Injection, Indirect Prompt Injection, Context Injection, context manipulation, and AI attacks.</li>
+            <li><strong>AI Agent Security:</strong> Engineering controls for agents, model interactions, tool execution, external inputs, and sensitive context handling.</li>
+            <li><strong>Prompt & Context Integrity:</strong> Protecting AI workflows from malicious instructions, untrusted context, data manipulation, and unauthorized execution.</li>
+            <li><strong>Platform Architecture:</strong> Leading a unified cybersecurity ecosystem connecting 14 specialized technology divisions.</li>
+            <li><strong>Offensive Security:</strong> Penetration testing, vulnerability assessment, and application and network security testing.</li>
+            <li><strong>Defensive Security:</strong> Security monitoring, threat detection, incident response, XDR, and defensive engineering.</li>
+            <li><strong>AI-Driven Threat Intelligence:</strong> Integrating intelligent threat analysis, AI-assisted security operations, and automated workflows.</li>
+            <li><strong>Cloud & Infrastructure Security:</strong> Securing cloud environments, infrastructure, APIs, digital banking, and critical systems.</li>
+            <li><strong>Security Automation & Human Oversight:</strong> Building intelligent workflows with controlled automation and human approval for high-risk tasks.</li>
+          </ul>
+          <p>
+            <strong>Technology vision:</strong> Building a unified, intelligent, sovereign
+            AI cybersecurity ecosystem combining cybersecurity, AI security,
+            offensive and defensive capabilities, and threat intelligence.
+          </p>
+          <p>
+            <strong>Strategic focus:</strong> Advancing cybersecurity and AI security
+            innovation in Somalia, Africa, and globally through research,
+            engineering, platform development, and collaboration.
+          </p>
+        </article>
+
+        <!-- FUTURE READY SKILLS TRAINING -->
+        <article class="experience-card">
+          <div class="experience-highlight">Training Facilitator</div>
+          <h3>Future Ready Skills Training</h3>
+          <div class="company-name">Somali Innovation Hub (SiHub)</div>
+          <div class="job-date">Mogadishu, Somalia · 4-hour training</div>
+          <div class="experience-meta">
+            <span>Digital Skills</span>
+            <span>AI Awareness</span>
+            <span>Future-Ready Skills</span>
+            <span>Youth Empowerment</span>
+          </div>
+          <p>
+            Facilitated a Future Ready Skills training organized by Somali
+            Innovation Hub, sharing practical knowledge with young people and
+            encouraging the use of digital skills and AI awareness in learning,
+            problem-solving, and future work.
+          </p>
+          <ul>
+            <li>Introduced participants to artificial intelligence and practical digital tools.</li>
+            <li>Explored how digital skills and AI can support learning and workplace readiness.</li>
+            <li>Encouraged participants to turn ideas into practical solutions and projects.</li>
+            <li>Led knowledge-sharing and interactive discussion with young participants.</li>
+          </ul>
+          <div class="training-gallery">
+            <img src="./sihub-training-session-1.webp" alt="Future Ready Skills training session at Somali Innovation Hub">
+            <img src="./sihub-training-session-2.webp" alt="Facilitating an AI and digital skills training session at SiHub">
+          </div>
+        </article>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-no">03 / Technical Skills</div>
+        <h2>Tools & Technologies</h2>
+        <p>
+          Technologies and technical areas I work with, study,
+          and apply in practical projects and labs.
+        </p>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-category-title">
+          IT Infrastructure & System Administration
+        </h3>
+
+        <div class="skills-grid">
+          <div class="skill"><span class="symbol">🖥️</span><span>IT Support</span></div>
+          <div class="skill"><span class="symbol">⚙️</span><span>System Administration</span></div>
+          <div class="skill"><span class="symbol">🌐</span><span>Computer Networking</span></div>
+          <div class="skill"><span class="symbol">🪟</span><span>Windows Server</span></div>
+          <div class="skill"><span class="symbol">🐧</span><span>Linux Administration</span></div>
+          <div class="skill"><span class="symbol">🔧</span><span>Hardware & Troubleshooting</span></div>
+          <div class="skill"><span class="symbol">📡</span><span>TCP/IP & DNS</span></div>
+          <div class="skill"><span class="symbol">🔐</span><span>Active Directory</span></div>
+          <div class="skill"><span class="symbol">☁️</span><span>Microsoft 365</span></div>
+          <div class="skill"><span class="symbol">▣</span><span>VMware & Virtualization</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-category-title">
+          Cybersecurity & SOC Operations
+        </h3>
+
+        <div class="skills-grid">
+          <div class="skill"><span class="symbol">🛡️</span><span>Cybersecurity</span></div>
+          <div class="skill"><span class="symbol">🔍</span><span>Security Operations (SOC)</span></div>
+          <div class="skill"><span class="symbol">🚨</span><span>Incident Response</span></div>
+          <div class="skill"><span class="symbol">📊</span><span>Security Monitoring</span></div>
+          <div class="skill"><span class="symbol">🧪</span><span>Penetration Testing</span></div>
+          <div class="skill"><span class="symbol">⌁</span><span>Kali Linux</span></div>
+          <div class="skill"><span class="symbol">🐛</span><span>Vulnerability Assessment</span></div>
+          <div class="skill"><span class="symbol">🌐</span><span>Web Application Security</span></div>
+          <div class="skill"><span class="symbol">🔎</span><span>Network Security</span></div>
+          <div class="skill"><span class="symbol">⬡</span><span>Security Tools</span></div>
+          <div class="skill"><span class="symbol">📁</span><span>Digital Forensics</span></div>
+          <div class="skill"><span class="symbol">🧠</span><span>Threat Intelligence</span></div>
+          <div class="skill"><span class="symbol">📝</span><span>Security Assessment</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-category-title">
+          Advanced Cybersecurity Tools & Technologies
+        </h3>
+
+        <div class="skills-grid">
+          <div class="skill"><span class="symbol">🛡️</span><span>EDR / XDR</span></div>
+          <div class="skill"><span class="symbol">🔥</span><span>Firewall Administration</span></div>
+          <div class="skill"><span class="symbol">🔒</span><span>VPN Configuration</span></div>
+          <div class="skill"><span class="symbol">🕷️</span><span>Burp Suite</span></div>
+          <div class="skill"><span class="symbol">📡</span><span>Nmap</span></div>
+          <div class="skill"><span class="symbol">🦈</span><span>Wireshark</span></div>
+          <div class="skill"><span class="symbol">💥</span><span>Metasploit Framework</span></div>
+          <div class="skill"><span class="symbol">🌐</span><span>OWASP Top 10</span></div>
+          <div class="skill"><span class="symbol">🗄️</span><span>SQL & Database Administration</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-category-title">
+          Software Development & Programming
+        </h3>
+
+        <div class="skills-grid">
+          <div class="skill"><span class="symbol">Py</span><span>Python</span></div>
+          <div class="skill"><span class="symbol">JS</span><span>JavaScript</span></div>
+          <div class="skill"><span class="symbol">TS</span><span>TypeScript</span></div>
+          <div class="skill"><span class="symbol">◉</span><span>Docker</span></div>
+          <div class="skill"><span class="symbol">⑂</span><span>Git & GitHub</span></div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3 class="skill-category-title">
+          AI-Assisted Software Engineering & Development
+        </h3>
+
+        <div class="skills-grid">
+          <div class="skill"><span class="symbol">🤖</span><span>AI-Assisted Coding</span></div>
+          <div class="skill"><span class="symbol">⚡</span><span>AI-Assisted Software Engineering</span></div>
+          <div class="skill"><span class="symbol">🐞</span><span>AI Code Debugging</span></div>
+          <div class="skill"><span class="symbol">💻</span><span>AI-Powered App Development</span></div>
+          <div class="skill"><span class="symbol">🎨</span><span>AI UI/UX Design</span></div>
+          <div class="skill"><span class="symbol">🧩</span><span>AI Code Generation</span></div>
+          <div class="skill"><span class="symbol">🔄</span><span>AI-Assisted Automation</span></div>
+          <div class="skill"><span class="symbol">🧠</span><span>Prompt Engineering</span></div>
+          <div class="skill"><span class="symbol">🌐</span><span>AI Web Development</span></div>
+          <div class="skill"><span class="symbol">✧</span><span>AI & LLMs</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-no">04 / Education</div>
+        <h2>Academic Background</h2>
+        <p>My formal education in information technology and computer science.</p>
+      </div>
+
+      <div class="edu-grid reveal">
+        <article class="edu-card">
+          <div class="round-icon">✧</div>
+          <div>
+            <h3>Master of Science in Computer Science</h3>
+            <p>Currently enrolled</p>
+            <span class="status">In progress · Approximately 6 months remaining</span>
+          </div>
+        </article>
+
+        <article class="edu-card">
+          <div class="round-icon">⌘</div>
+          <div>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>Puntland State University (PSU)</p>
+            <span class="status">Completed</span>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-no">05 / Certifications</div>
+        <h2>Professional Certifications & Training</h2>
+        <p>Completed courses and learning paths. Certificate verification links can be added when available.</p>
+      </div>
+
+      <div class="cert-grid reveal">
+
+        <article class="cert">
+          <span class="cert-num">01</span>
+          <div><h3>Ethical Hacking</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">02</span>
+          <div><h3>Junior Cybersecurity Analyst Career Path</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">03</span>
+          <div><h3>IT Support Specialist Career Path</h3><p>Cisco Networking Academy </p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">04</span>
+          <div><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">05</span>
+          <div><h3>Introduction to Kali Linux</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">06</span>
+          <div><h3>Internet of Things (IoT)</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">07</span>
+          <div><h3>Computer Hardware Basics</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">08</span>
+          <div><h3>Networking Devices & Initial Configuration</h3><p>Cisco Networking Academy</p></div>
+        </article>
+
+        <article class="cert">
+          <span class="cert-num">09</span>
+          <div><h3>Project Management Essentials</h3><p>Professional Training</p></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-no">06 / Featured Projects</div>
+        <h2>Projects & Practical Work</h2>
+        <p>Explore my cybersecurity projects and practical lab work.</p>
+      </div>
+
+      <div class="projects-grid reveal">
+
+        <!-- PROJECT 1: AWM NEXUS -->
+        <article class="project">
+
+          <a class="project-visual" href="nexus.html" aria-label="Open AWM NEXUS project">
+            <img src="nexus-1.jpg" alt="AWM NEXUS Pentest Ops dashboard screenshot">
+          </a>
+
+          <div class="project-body">
+            <h3>AWM NEXUS</h3>
+
+            <p>
+              Offensive Security Engagement Intelligence Platform for organizing authorized pentest activities, assets, evidence, findings, validation steps, and attack-path intelligence.
+            </p>
+
+            <div class="tags">
+              <span>Offensive Security</span>
+              <span>Pentest Ops</span>
+              <span>AI Agents</span>
+              <span>Evidence</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link" href="nexus.html">
+                Explore Project Details →
+              </a>
+
+              <a class="project-link"
+                 href="https://awn-nexus-pentest-soc-5expd.faable.link/"
+                 target="_blank"
+                 rel="noopener">
+                Open Live AWM NEXUS ↗
+              </a>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- PROJECT 2: CYBERSECURITY HOME LAB -->
+        <article class="project">
+          <div class="project-visual lab-visual">
+            <img src="./home-lab1.jpeg"
+                 alt="AWM Cybersecurity Home Lab workstation">
+          </div>
+
+          <div class="project-body">
+            <h3>Cybersecurity Home Lab</h3>
+
+            <p>
+              Hands-on learning environment for Kali Linux, Linux administration, networking diagnostics, security tools, and authorized testing exercises.
+            </p>
+
+            <div class="tags">
+              <span>Kali Linux</span>
+              <span>Networking</span>
+              <span>Linux</span>
+              <span>Security Testing</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link" href="#contact">
+                Discuss this Project →
+              </a>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- PROJECT 3: AWM AI SOC SENIOR -->
+        <article class="project">
+
+          <div class="project-visual soc-visual">
+            <img src="./dashboar.jpg"
+                 alt="AWM AI SOC SENIOR security operations dashboard">
+          </div>
+
+          <div class="project-body">
+            <h3>AWM AI SOC SENIOR</h3>
+
+            <p>
+              Enterprise AI-powered Security Operations Center platform designed to support security monitoring, threat detection, threat intelligence, vulnerability management, and incident response in one unified environment.
+            </p>
+
+            <div class="tags">
+              <span>AI Cybersecurity</span>
+              <span>SIEM</span>
+              <span>EDR / NDR</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link"
+                 href="https://github.com/Awmcybersec/WM-SOC-Project"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                View Source Code ↗
+              </a>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- PROJECT 4: SOMALI INNOVATION HUB DIGITAL ECOSYSTEM -->
+        <article class="project">
+
+          <div class="sihub-project-gallery" aria-label="Somali Innovation Hub website screenshots">
+            <a href="https://www.sihubtalks.com/" target="_blank" rel="noopener noreferrer"
+               aria-label="Open Somali Innovation Hub main website">
+              <img src="./sihub-main-website.webp"
+                   alt="Somali Innovation Hub main website homepage screenshot"
+                   loading="lazy">
+            </a>
+            <a href="https://www.sihubtalks.com/institute" target="_blank" rel="noopener noreferrer"
+               aria-label="Open SiHub Digital Skills Institute website">
+              <img src="./sihub-institute-website.webp"
+                   alt="SiHub Digital Skills Institute homepage screenshot"
+                   loading="lazy">
+            </a>
+          </div>
+
+          <div class="project-body">
+            <h3>Somali Innovation Hub – Digital Ecosystem</h3>
+
+            <p>
+              Designed and developed the Somali Innovation Hub main website and
+              the SiHub Digital Skills Institute website, including UI/UX design
+              and web development. The main website presents SiHub's innovation
+              ecosystem, programmes, entrepreneurship activities, events and impact.
+              The Institute website focuses on digital skills education, academies,
+              courses, instructors, admissions and certificates.
+            </p>
+
+            <p>
+              <strong>AI Customer Support:</strong> An AI-powered support assistant
+              helps visitors with common questions, guides them to relevant
+              information and basic troubleshooting, and escalates requests that
+              require human assistance to the SiHub team.
+            </p>
+
+            <div class="tags">
+              <span>UI/UX Design</span>
+              <span>Web Development</span>
+              <span>Digital Education</span>
+              <span>AI Customer Support</span>
+              <span>Somali Innovation Hub</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link"
+                 href="https://www.sihubtalks.com/"
+                 target="_blank" rel="noopener noreferrer">
+                Open Main SiHub Website ↗
+              </a>
+
+              <a class="project-link"
+                 href="https://www.sihubtalks.com/institute"
+                 target="_blank" rel="noopener noreferrer">
+                Open SiHub Institute ↗
+              </a>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CV & CAREER RESOURCES -->
+  <section id="career-assets">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <div class="section-no">07 / Career Resources</div>
+        <h2>CV & Project Evidence</h2>
+        <p>
+          Review a CV document and explore visual evidence of selected
+          technical and cybersecurity projects.
+        </p>
+      </div>
+
+      <div class="asset-grid reveal">
+
+        <!-- PUBLISHED CV: STORED IN THE REPOSITORY -->
+        <article class="asset-card">
+          <h3>Professional CV</h3>
+          <p>
+            View my professional CV online or download the PDF document.
+          </p>
+
+          <div class="asset-status" aria-live="polite">
+            Current CV · PDF format
+          </div>
+
+          <div class="asset-preview active" id="cvPreview">
+            <iframe
+              id="cvFrame"
+              src="assets/Abdulkadir_Hassan_Mohamud_Executive_CV.pdf"
+              title="Abdulkadir Hassan Mohamud - Professional CV"
+              loading="lazy"
+            ></iframe>
+
+            <div class="asset-actions">
+              <a
+                class="asset-button"
+                href="assets/Abdulkadir_Hassan_Mohamud_Executive_CV.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                View CV
+              </a>
+
+              <a
+                class="asset-button"
+                href="assets/Abdulkadir_Hassan_Mohamud_Executive_CV.pdf"
+                download="Abdulkadir_Hassan_Mohamud_Executive_CV.pdf"
+              >
+                Download CV
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- STATIC PROJECT EVIDENCE GALLERY -->
+        <article class="asset-card">
+          <h3>Project Evidence Gallery</h3>
+
+          <p>
+            Explore screenshots and visual evidence from my cybersecurity
+            projects, AWM SOC platform, and practical Home Lab.
+            Click any image to view it in fullscreen.
+          </p>
+
+          <div class="evidence-grid" id="evidenceGrid">
+
+            <div class="evidence-item"
+                 onclick="openEvidenceImage('./five.jpg', 'Wireshark Home Lab Evidence')">
+              <img src="./five.jpg"
+                   alt="Wireshark Home Lab Evidence"
+                   loading="lazy">
+              <div class="evidence-caption">Wireshark Home Lab Evidence</div>
+            </div>
+
+            <div class="evidence-item"
+                 onclick="openEvidenceImage('./one.jpg', 'Nmap Home Lab Evidence')">
+              <img src="./one.jpg"
+                   alt="Nmap Home Lab Evidence"
+                   loading="lazy">
+              <div class="evidence-caption">Nmap Home Lab Evidence</div>
+            </div>
+
+            <div class="evidence-item"
+                 onclick="openEvidenceImage('./two.jpg', 'WhatWeb Home Lab Evidence ')">
+              <img src="./two.jpg"
+                   alt="WhatWeb Home Lab Evidence"
+                   loading="lazy">
+              <div class="evidence-caption">WhatWeb Home Lab Evidence</div>
+            </div>
+
+            <div class="evidence-item"
+                 onclick="openEvidenceImage('./three.jpg', 'Wapiti Tool Home Lab Evidence')">
+              <img src="./three.jpg"
+                   alt="Wapiti Tool Home Lab Evidence"
+                   loading="lazy">
+              <div class="evidence-caption">Wapiti Tool Home Lab Evidence</div>
+            </div>
+
+            <div class="evidence-item"
+                 onclick="openEvidenceImage('./four.jpg', 'SQLMap Tool Home Lab Evidence')">
+              <img src="./four.jpg"
+                   alt="SQLMap Tool Home Lab Evidence"
+                   loading="lazy">
+              <div class="evidence-caption">SQLMap Tool Home Lab Evidence</div>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- FULLSCREEN IMAGE VIEWER -->
+  <div class="image-viewer"
+       id="imageViewer"
+       role="dialog"
+       aria-modal="true"
+       aria-label="Project image viewer"
+       onclick="closeEvidenceImage()">
+
+    <button class="close-viewer"
+            type="button"
+            aria-label="Close image"
+            onclick="event.stopPropagation(); closeEvidenceImage();">
+      &times;
+    </button>
+
+    <img id="fullEvidenceImage" src="" alt="">
+
+    <p id="fullEvidenceCaption"></p>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+
+      <div class="contact-panel reveal">
+
+        <div class="section-head">
+          <div class="section-no">08 / Contact</div>
+          <h2>Let's Connect</h2>
+          <p>Interested in IT Support, cybersecurity, technical projects, or remote opportunities? Feel free to get in touch.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-item">
+            <small>EMAIL</small>
+            <a href="mailto:abdulkadirwaajib@gmail.com">abdulkadirwaajib@gmail.com</a>
+          </div>
+
+          <div class="contact-item">
+            <small>WhatsApp Number</small>
+            <a href="https://wa.me/252615318378?text=Hello%20Abdulkadir%2C%20I%20visited%20your%20portfolio."
+               target="_blank"
+               rel="noopener noreferrer">
+              +252 615 318 378
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <small>LINKEDIN</small>
+            <a href="https://linkedin.com/in/eng-abdulkadir-mohamud-15a504331" target="_blank" rel="noopener">
+              linkedin.com/in/eng-abdulkadir-mohamud-15a504331 ↗
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <small>AWM NEXUS</small>
+            <a href="https://awn-nexus-pentest-soc-5expd.faable.link/" target="_blank" rel="noopener">
+              AWM NEXUS ↗
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <span class="footer-brand">AHM</span>
+      &nbsp; Abdulkadir Hassan Mohamud
+    </div>
+
+    <div>IT Professional · Cybersecurity Analyst · Ethical Hacker · AI Developer</div>
+
+    <div>© <span id="year"></span> All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="to-top" id="toTop" href="#home" aria-label="Back to top">↑</a>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    });
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: .12 });
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    revealObserver.observe(el);
+  });
+
+  const toTop = document.getElementById('toTop');
+
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+
+  const sections = [...document.querySelectorAll('main section[id]')];
+
+  const navObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.querySelectorAll('a').forEach(a => {
+          a.classList.toggle(
+            'active',
+            a.getAttribute('href') === '#' + entry.target.id
+          );
+        });
+      }
+    });
+  }, { rootMargin: '-35% 0px -55% 0px' });
+
+  sections.forEach(s => navObserver.observe(s));
+
+
+  /* =====================================================
+     CV PDF PREVIEW AND DOWNLOAD
+     The PDF is stored in the repository so it remains
+     available to every visitor after GitHub Pages deploys.
+  ===================================================== */
+
+  /* =====================================================
+     PROJECT EVIDENCE GALLERY - FULLSCREEN IMAGE VIEWER
+  ===================================================== */
+
+  const imageViewer = document.getElementById('imageViewer');
+  const fullEvidenceImage = document.getElementById('fullEvidenceImage');
+  const fullEvidenceCaption = document.getElementById('fullEvidenceCaption');
+
+  function openEvidenceImage(src, caption) {
+    fullEvidenceImage.src = src;
+    fullEvidenceImage.alt = caption;
+    fullEvidenceCaption.textContent = caption;
+
+    imageViewer.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeEvidenceImage() {
+    imageViewer.classList.remove('active');
+    document.body.style.overflow = '';
+    fullEvidenceImage.src = '';
+  }
+
+  fullEvidenceImage.addEventListener('click', event => {
+    event.stopPropagation();
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && imageViewer.classList.contains('active')) {
+      closeEvidenceImage();
+    }
+  });
+</script>
+
+</body>
+</html>
